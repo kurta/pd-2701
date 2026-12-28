@@ -258,3 +258,6 @@ PAGERDUTY_API_TOKEN="$(op read 'op://…')" go test -tags live ./internal/pd
 * Count wide characters as two columns when aligning.
 * Add the opt-in `--csv-safe` flag described above.
 * Add a `--region eu` option for EU accounts.
+
+# Further Notes
+I used this exercise as an opportunity to become familiar with using the "Elephant-Goldfish" model of AI harness with Claude. See https://github.com/google/elephant-goldfish-model for details. The full process was definitely overkill (as expected) for this exercise, but still worthwhile to become a bit familiar with the process.
