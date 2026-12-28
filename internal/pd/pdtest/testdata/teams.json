@@ -1,0 +1,20 @@
+[
+  {
+    "id": "PTEAM01",
+    "type": "team",
+    "summary": "Ops",
+    "name": "Ops",
+    "description": "Operations",
+    "self": "https://api.pagerduty.com/teams/PTEAM01",
+    "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+  },
+  {
+    "id": "PTEAM02",
+    "type": "team",
+    "summary": "DevOps",
+    "name": "DevOps",
+    "description": null,
+    "self": "https://api.pagerduty.com/teams/PTEAM02",
+    "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+  }
+]

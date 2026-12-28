@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "PU00001",
+    "type": "user",
+    "summary": "User 01",
+    "name": "User 01",
+    "email": "user01@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0011X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user01@example.com",
+        "self": "https://api.pagerduty.com/users/PU00001/contact_methods/PC0011X",
+        "html_url": null
+      },
+      {
+        "id": "PC0012X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550101",
+        "self": "https://api.pagerduty.com/users/PU00001/contact_methods/PC0012X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0013X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550101",
+        "self": "https://api.pagerduty.com/users/PU00001/contact_methods/PC0013X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00001",
+    "html_url": "https://example.pagerduty.com/users/PU00001"
+  },
+  {
+    "id": "PU00002",
+    "type": "user",
+    "summary": "User 02",
+    "name": "User 02",
+    "email": "user02@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0021X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user02@example.com",
+        "self": "https://api.pagerduty.com/users/PU00002/contact_methods/PC0021X",
+        "html_url": null
+      },
+      {
+        "id": "PC0022X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550102",
+        "self": "https://api.pagerduty.com/users/PU00002/contact_methods/PC0022X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0023X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550102",
+        "self": "https://api.pagerduty.com/users/PU00002/contact_methods/PC0023X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00002",
+    "html_url": "https://example.pagerduty.com/users/PU00002"
+  },
+  {
+    "id": "PU00003",
+    "type": "user",
+    "summary": "User 03",
+    "name": "User 03",
+    "email": "user03@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00003",
+    "html_url": "https://example.pagerduty.com/users/PU00003"
+  },
+  {
+    "id": "PU00004",
+    "type": "user",
+    "summary": "User 04",
+    "name": "User 04",
+    "email": "user04@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0041X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user04@example.com",
+        "self": "https://api.pagerduty.com/users/PU00004/contact_methods/PC0041X",
+        "html_url": null
+      },
+      {
+        "id": "PC0042X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550104",
+        "self": "https://api.pagerduty.com/users/PU00004/contact_methods/PC0042X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0043X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550104",
+        "self": "https://api.pagerduty.com/users/PU00004/contact_methods/PC0043X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00004",
+    "html_url": "https://example.pagerduty.com/users/PU00004"
+  },
+  {
+    "id": "PU00005",
+    "type": "user",
+    "summary": "User 05",
+    "name": "User 05",
+    "email": "user05@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0051X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work; main: desk",
+        "address": "user05@example.com",
+        "self": "https://api.pagerduty.com/users/PU00005/contact_methods/PC0051X",
+        "html_url": null
+      },
+      {
+        "id": "PC0052X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550105",
+        "self": "https://api.pagerduty.com/users/PU00005/contact_methods/PC0052X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0053X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550105",
+        "self": "https://api.pagerduty.com/users/PU00005/contact_methods/PC0053X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00005",
+    "html_url": "https://example.pagerduty.com/users/PU00005"
+  },
+  {
+    "id": "PU00006",
+    "type": "user",
+    "summary": "User 06",
+    "name": "User 06",
+    "email": "user06@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0061X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user06@example.com",
+        "self": "https://api.pagerduty.com/users/PU00006/contact_methods/PC0061X",
+        "html_url": null
+      },
+      {
+        "id": "PC0062X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550106",
+        "self": "https://api.pagerduty.com/users/PU00006/contact_methods/PC0062X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0063X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550106",
+        "self": "https://api.pagerduty.com/users/PU00006/contact_methods/PC0063X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00006",
+    "html_url": "https://example.pagerduty.com/users/PU00006"
+  },
+  {
+    "id": "PU00007",
+    "type": "user",
+    "summary": "User 07 With A Very Long Display Name",
+    "name": "User 07 With A Very Long Display Name",
+    "email": "user07@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0071X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user07@example.com",
+        "self": "https://api.pagerduty.com/users/PU00007/contact_methods/PC0071X",
+        "html_url": null
+      },
+      {
+        "id": "PC0072X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550107",
+        "self": "https://api.pagerduty.com/users/PU00007/contact_methods/PC0072X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0073X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550107",
+        "self": "https://api.pagerduty.com/users/PU00007/contact_methods/PC0073X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00007",
+    "html_url": "https://example.pagerduty.com/users/PU00007"
+  },
+  {
+    "id": "PU00008",
+    "type": "user",
+    "summary": "Zoë Ünïcode 08",
+    "name": "Zoë Ünïcode 08",
+    "email": "user08@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0081X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user08@example.com",
+        "self": "https://api.pagerduty.com/users/PU00008/contact_methods/PC0081X",
+        "html_url": null
+      },
+      {
+        "id": "PC0082X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550108",
+        "self": "https://api.pagerduty.com/users/PU00008/contact_methods/PC0082X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0083X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550108",
+        "self": "https://api.pagerduty.com/users/PU00008/contact_methods/PC0083X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00008",
+    "html_url": "https://example.pagerduty.com/users/PU00008"
+  },
+  {
+    "id": "PU00009",
+    "type": "user",
+    "summary": "User 09",
+    "name": "User 09",
+    "email": "user09@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0091X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user09@example.com",
+        "self": "https://api.pagerduty.com/users/PU00009/contact_methods/PC0091X",
+        "html_url": null
+      },
+      {
+        "id": "PC0092X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550109",
+        "self": "https://api.pagerduty.com/users/PU00009/contact_methods/PC0092X",
+        "html_url": null,
+        "country_code": 0
+      },
+      {
+        "id": "PC0093X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550109",
+        "self": "https://api.pagerduty.com/users/PU00009/contact_methods/PC0093X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00009",
+    "html_url": "https://example.pagerduty.com/users/PU00009"
+  },
+  {
+    "id": "PU00010",
+    "type": "user",
+    "summary": "User 10",
+    "name": "User 10",
+    "email": "user10@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0101X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user10@example.com",
+        "self": "https://api.pagerduty.com/users/PU00010/contact_methods/PC0101X",
+        "html_url": null
+      },
+      {
+        "id": "PC0102X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550110",
+        "self": "https://api.pagerduty.com/users/PU00010/contact_methods/PC0102X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0103X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550110",
+        "self": "https://api.pagerduty.com/users/PU00010/contact_methods/PC0103X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0104X",
+        "type": "push_notification_contact_method",
+        "summary": "Phone app",
+        "label": "Phone app",
+        "address": "device-token-10",
+        "self": "https://api.pagerduty.com/users/PU00010/contact_methods/PC0104X",
+        "html_url": null
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00010",
+    "html_url": "https://example.pagerduty.com/users/PU00010"
+  },
+  {
+    "id": "PU00011",
+    "type": "user",
+    "summary": "User 11",
+    "name": "User 11",
+    "email": "user11@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0111X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user11@example.com",
+        "self": "https://api.pagerduty.com/users/PU00011/contact_methods/PC0111X",
+        "html_url": null
+      },
+      {
+        "id": "PC0112X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550111",
+        "self": "https://api.pagerduty.com/users/PU00011/contact_methods/PC0112X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0113X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550111",
+        "self": "https://api.pagerduty.com/users/PU00011/contact_methods/PC0113X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0115X",
+        "type": "whatsapp_contact_method",
+        "summary": "Chat",
+        "label": "Chat",
+        "address": "chat-11",
+        "self": "https://api.pagerduty.com/users/PU00011/contact_methods/PC0115X",
+        "html_url": null
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00011",
+    "html_url": "https://example.pagerduty.com/users/PU00011"
+  },
+  {
+    "id": "PU00012",
+    "type": "user",
+    "summary": "User 12",
+    "name": "User 12",
+    "email": "user12@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0121X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user12@example.com",
+        "self": "https://api.pagerduty.com/users/PU00012/contact_methods/PC0121X",
+        "html_url": null
+      },
+      {
+        "id": "PC0122X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550112",
+        "self": "https://api.pagerduty.com/users/PU00012/contact_methods/PC0122X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0123X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550112",
+        "self": "https://api.pagerduty.com/users/PU00012/contact_methods/PC0123X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00012",
+    "html_url": "https://example.pagerduty.com/users/PU00012"
+  },
+  {
+    "id": "PU00013",
+    "type": "user",
+    "summary": "User 13",
+    "name": "User 13",
+    "email": "user13@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0131X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user13@example.com",
+        "self": "https://api.pagerduty.com/users/PU00013/contact_methods/PC0131X",
+        "html_url": null
+      },
+      {
+        "id": "PC0132X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550113",
+        "self": "https://api.pagerduty.com/users/PU00013/contact_methods/PC0132X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0133X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550113",
+        "self": "https://api.pagerduty.com/users/PU00013/contact_methods/PC0133X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00013",
+    "html_url": "https://example.pagerduty.com/users/PU00013"
+  },
+  {
+    "id": "PU00014",
+    "type": "user",
+    "summary": "User 14",
+    "name": "User 14",
+    "email": "user14@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0141X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user14@example.com",
+        "self": "https://api.pagerduty.com/users/PU00014/contact_methods/PC0141X",
+        "html_url": null
+      },
+      {
+        "id": "PC0142X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550114",
+        "self": "https://api.pagerduty.com/users/PU00014/contact_methods/PC0142X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0143X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550114",
+        "self": "https://api.pagerduty.com/users/PU00014/contact_methods/PC0143X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00014",
+    "html_url": "https://example.pagerduty.com/users/PU00014"
+  },
+  {
+    "id": "PU00015",
+    "type": "user",
+    "summary": "User 15",
+    "name": "User 15",
+    "email": "user15@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0151X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user15@example.com",
+        "self": "https://api.pagerduty.com/users/PU00015/contact_methods/PC0151X",
+        "html_url": null
+      },
+      {
+        "id": "PC0152X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550115",
+        "self": "https://api.pagerduty.com/users/PU00015/contact_methods/PC0152X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0153X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550115",
+        "self": "https://api.pagerduty.com/users/PU00015/contact_methods/PC0153X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00015",
+    "html_url": "https://example.pagerduty.com/users/PU00015"
+  },
+  {
+    "id": "PU00016",
+    "type": "user",
+    "summary": "User 16",
+    "name": "User 16",
+    "email": "user16@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0161X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user16@example.com",
+        "self": "https://api.pagerduty.com/users/PU00016/contact_methods/PC0161X",
+        "html_url": null
+      },
+      {
+        "id": "PC0162X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550116",
+        "self": "https://api.pagerduty.com/users/PU00016/contact_methods/PC0162X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0163X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550116",
+        "self": "https://api.pagerduty.com/users/PU00016/contact_methods/PC0163X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00016",
+    "html_url": "https://example.pagerduty.com/users/PU00016"
+  },
+  {
+    "id": "PU00017",
+    "type": "user",
+    "summary": "User 17",
+    "name": "User 17",
+    "email": "user17@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0171X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user17@example.com",
+        "self": "https://api.pagerduty.com/users/PU00017/contact_methods/PC0171X",
+        "html_url": null
+      },
+      {
+        "id": "PC0172X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550117",
+        "self": "https://api.pagerduty.com/users/PU00017/contact_methods/PC0172X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0173X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550117",
+        "self": "https://api.pagerduty.com/users/PU00017/contact_methods/PC0173X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00017",
+    "html_url": "https://example.pagerduty.com/users/PU00017"
+  },
+  {
+    "id": "PU00018",
+    "type": "user",
+    "summary": "User 18",
+    "name": "User 18",
+    "email": "user18@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0181X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user18@example.com",
+        "self": "https://api.pagerduty.com/users/PU00018/contact_methods/PC0181X",
+        "html_url": null
+      },
+      {
+        "id": "PC0182X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550118",
+        "self": "https://api.pagerduty.com/users/PU00018/contact_methods/PC0182X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0183X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550118",
+        "self": "https://api.pagerduty.com/users/PU00018/contact_methods/PC0183X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00018",
+    "html_url": "https://example.pagerduty.com/users/PU00018"
+  },
+  {
+    "id": "PU00019",
+    "type": "user",
+    "summary": "User 19",
+    "name": "User 19",
+    "email": "user19@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0191X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user19@example.com",
+        "self": "https://api.pagerduty.com/users/PU00019/contact_methods/PC0191X",
+        "html_url": null
+      },
+      {
+        "id": "PC0192X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550119",
+        "self": "https://api.pagerduty.com/users/PU00019/contact_methods/PC0192X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0193X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550119",
+        "self": "https://api.pagerduty.com/users/PU00019/contact_methods/PC0193X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00019",
+    "html_url": "https://example.pagerduty.com/users/PU00019"
+  },
+  {
+    "id": "PU00020",
+    "type": "user",
+    "summary": "User 20",
+    "name": "User 20",
+    "email": "user20@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0201X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user20@example.com",
+        "self": "https://api.pagerduty.com/users/PU00020/contact_methods/PC0201X",
+        "html_url": null
+      },
+      {
+        "id": "PC0202X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550120",
+        "self": "https://api.pagerduty.com/users/PU00020/contact_methods/PC0202X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0203X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550120",
+        "self": "https://api.pagerduty.com/users/PU00020/contact_methods/PC0203X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00020",
+    "html_url": "https://example.pagerduty.com/users/PU00020"
+  },
+  {
+    "id": "PU00021",
+    "type": "user",
+    "summary": "User 21",
+    "name": "User 21",
+    "email": "user21@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0211X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user21@example.com",
+        "self": "https://api.pagerduty.com/users/PU00021/contact_methods/PC0211X",
+        "html_url": null
+      },
+      {
+        "id": "PC0212X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550121",
+        "self": "https://api.pagerduty.com/users/PU00021/contact_methods/PC0212X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0213X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550121",
+        "self": "https://api.pagerduty.com/users/PU00021/contact_methods/PC0213X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00021",
+    "html_url": "https://example.pagerduty.com/users/PU00021"
+  },
+  {
+    "id": "PU00022",
+    "type": "user",
+    "summary": "User 22",
+    "name": "User 22",
+    "email": "user22@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0221X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user22@example.com",
+        "self": "https://api.pagerduty.com/users/PU00022/contact_methods/PC0221X",
+        "html_url": null
+      },
+      {
+        "id": "PC0222X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550122",
+        "self": "https://api.pagerduty.com/users/PU00022/contact_methods/PC0222X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0223X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550122",
+        "self": "https://api.pagerduty.com/users/PU00022/contact_methods/PC0223X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00022",
+    "html_url": "https://example.pagerduty.com/users/PU00022"
+  },
+  {
+    "id": "PU00023",
+    "type": "user",
+    "summary": "User 23",
+    "name": "User 23",
+    "email": "user23@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0231X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user23@example.com",
+        "self": "https://api.pagerduty.com/users/PU00023/contact_methods/PC0231X",
+        "html_url": null
+      },
+      {
+        "id": "PC0232X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550123",
+        "self": "https://api.pagerduty.com/users/PU00023/contact_methods/PC0232X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0233X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550123",
+        "self": "https://api.pagerduty.com/users/PU00023/contact_methods/PC0233X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00023",
+    "html_url": "https://example.pagerduty.com/users/PU00023"
+  },
+  {
+    "id": "PU00024",
+    "type": "user",
+    "summary": "User 24",
+    "name": "User 24",
+    "email": "user24@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0241X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user24@example.com",
+        "self": "https://api.pagerduty.com/users/PU00024/contact_methods/PC0241X",
+        "html_url": null
+      },
+      {
+        "id": "PC0242X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550124",
+        "self": "https://api.pagerduty.com/users/PU00024/contact_methods/PC0242X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0243X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550124",
+        "self": "https://api.pagerduty.com/users/PU00024/contact_methods/PC0243X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00024",
+    "html_url": "https://example.pagerduty.com/users/PU00024"
+  },
+  {
+    "id": "PU00025",
+    "type": "user",
+    "summary": "User 25",
+    "name": "User 25",
+    "email": "user25@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0251X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user25@example.com",
+        "self": "https://api.pagerduty.com/users/PU00025/contact_methods/PC0251X",
+        "html_url": null
+      },
+      {
+        "id": "PC0252X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550125",
+        "self": "https://api.pagerduty.com/users/PU00025/contact_methods/PC0252X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0253X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550125",
+        "self": "https://api.pagerduty.com/users/PU00025/contact_methods/PC0253X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM01",
+        "type": "team",
+        "summary": "Ops",
+        "name": "Ops",
+        "self": "https://api.pagerduty.com/teams/PTEAM01",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00025",
+    "html_url": "https://example.pagerduty.com/users/PU00025"
+  },
+  {
+    "id": "PU00026",
+    "type": "user",
+    "summary": "User 26",
+    "name": "User 26",
+    "email": "user26@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0261X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user26@example.com",
+        "self": "https://api.pagerduty.com/users/PU00026/contact_methods/PC0261X",
+        "html_url": null
+      },
+      {
+        "id": "PC0262X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550126",
+        "self": "https://api.pagerduty.com/users/PU00026/contact_methods/PC0262X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0263X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550126",
+        "self": "https://api.pagerduty.com/users/PU00026/contact_methods/PC0263X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00026",
+    "html_url": "https://example.pagerduty.com/users/PU00026"
+  },
+  {
+    "id": "PU00027",
+    "type": "user",
+    "summary": "User 27",
+    "name": "User 27",
+    "email": "user27@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0271X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user27@example.com",
+        "self": "https://api.pagerduty.com/users/PU00027/contact_methods/PC0271X",
+        "html_url": null
+      },
+      {
+        "id": "PC0272X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550127",
+        "self": "https://api.pagerduty.com/users/PU00027/contact_methods/PC0272X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0273X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550127",
+        "self": "https://api.pagerduty.com/users/PU00027/contact_methods/PC0273X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00027",
+    "html_url": "https://example.pagerduty.com/users/PU00027"
+  },
+  {
+    "id": "PU00028",
+    "type": "user",
+    "summary": "User 28",
+    "name": "User 28",
+    "email": "user28@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0281X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user28@example.com",
+        "self": "https://api.pagerduty.com/users/PU00028/contact_methods/PC0281X",
+        "html_url": null
+      },
+      {
+        "id": "PC0282X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550128",
+        "self": "https://api.pagerduty.com/users/PU00028/contact_methods/PC0282X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0283X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550128",
+        "self": "https://api.pagerduty.com/users/PU00028/contact_methods/PC0283X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00028",
+    "html_url": "https://example.pagerduty.com/users/PU00028"
+  },
+  {
+    "id": "PU00029",
+    "type": "user",
+    "summary": "User 29",
+    "name": "User 29",
+    "email": "user29@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0291X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user29@example.com",
+        "self": "https://api.pagerduty.com/users/PU00029/contact_methods/PC0291X",
+        "html_url": null
+      },
+      {
+        "id": "PC0292X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550129",
+        "self": "https://api.pagerduty.com/users/PU00029/contact_methods/PC0292X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0293X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550129",
+        "self": "https://api.pagerduty.com/users/PU00029/contact_methods/PC0293X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00029",
+    "html_url": "https://example.pagerduty.com/users/PU00029"
+  },
+  {
+    "id": "PU00030",
+    "type": "user",
+    "summary": "User 30",
+    "name": "User 30",
+    "email": "user30@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0301X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user30@example.com",
+        "self": "https://api.pagerduty.com/users/PU00030/contact_methods/PC0301X",
+        "html_url": null
+      },
+      {
+        "id": "PC0302X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550130",
+        "self": "https://api.pagerduty.com/users/PU00030/contact_methods/PC0302X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0303X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550130",
+        "self": "https://api.pagerduty.com/users/PU00030/contact_methods/PC0303X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00030",
+    "html_url": "https://example.pagerduty.com/users/PU00030"
+  },
+  {
+    "id": "PU00031",
+    "type": "user",
+    "summary": "User 31",
+    "name": "User 31",
+    "email": "user31@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0311X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user31@example.com",
+        "self": "https://api.pagerduty.com/users/PU00031/contact_methods/PC0311X",
+        "html_url": null
+      },
+      {
+        "id": "PC0312X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550131",
+        "self": "https://api.pagerduty.com/users/PU00031/contact_methods/PC0312X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0313X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550131",
+        "self": "https://api.pagerduty.com/users/PU00031/contact_methods/PC0313X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00031",
+    "html_url": "https://example.pagerduty.com/users/PU00031"
+  },
+  {
+    "id": "PU00032",
+    "type": "user",
+    "summary": "User 32",
+    "name": "User 32",
+    "email": "user32@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0321X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user32@example.com",
+        "self": "https://api.pagerduty.com/users/PU00032/contact_methods/PC0321X",
+        "html_url": null
+      },
+      {
+        "id": "PC0322X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550132",
+        "self": "https://api.pagerduty.com/users/PU00032/contact_methods/PC0322X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0323X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550132",
+        "self": "https://api.pagerduty.com/users/PU00032/contact_methods/PC0323X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00032",
+    "html_url": "https://example.pagerduty.com/users/PU00032"
+  },
+  {
+    "id": "PU00033",
+    "type": "user",
+    "summary": "User 33",
+    "name": "User 33",
+    "email": "user33@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0331X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user33@example.com",
+        "self": "https://api.pagerduty.com/users/PU00033/contact_methods/PC0331X",
+        "html_url": null
+      },
+      {
+        "id": "PC0332X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550133",
+        "self": "https://api.pagerduty.com/users/PU00033/contact_methods/PC0332X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0333X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550133",
+        "self": "https://api.pagerduty.com/users/PU00033/contact_methods/PC0333X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00033",
+    "html_url": "https://example.pagerduty.com/users/PU00033"
+  },
+  {
+    "id": "PU00034",
+    "type": "user",
+    "summary": "User 34",
+    "name": "User 34",
+    "email": "user34@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0341X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user34@example.com",
+        "self": "https://api.pagerduty.com/users/PU00034/contact_methods/PC0341X",
+        "html_url": null
+      },
+      {
+        "id": "PC0342X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550134",
+        "self": "https://api.pagerduty.com/users/PU00034/contact_methods/PC0342X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0343X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550134",
+        "self": "https://api.pagerduty.com/users/PU00034/contact_methods/PC0343X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00034",
+    "html_url": "https://example.pagerduty.com/users/PU00034"
+  },
+  {
+    "id": "PU00035",
+    "type": "user",
+    "summary": "User 35",
+    "name": "User 35",
+    "email": "user35@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0351X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user35@example.com",
+        "self": "https://api.pagerduty.com/users/PU00035/contact_methods/PC0351X",
+        "html_url": null
+      },
+      {
+        "id": "PC0352X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550135",
+        "self": "https://api.pagerduty.com/users/PU00035/contact_methods/PC0352X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0353X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550135",
+        "self": "https://api.pagerduty.com/users/PU00035/contact_methods/PC0353X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00035",
+    "html_url": "https://example.pagerduty.com/users/PU00035"
+  },
+  {
+    "id": "PU00036",
+    "type": "user",
+    "summary": "User 36",
+    "name": "User 36",
+    "email": "user36@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0361X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user36@example.com",
+        "self": "https://api.pagerduty.com/users/PU00036/contact_methods/PC0361X",
+        "html_url": null
+      },
+      {
+        "id": "PC0362X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550136",
+        "self": "https://api.pagerduty.com/users/PU00036/contact_methods/PC0362X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0363X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550136",
+        "self": "https://api.pagerduty.com/users/PU00036/contact_methods/PC0363X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00036",
+    "html_url": "https://example.pagerduty.com/users/PU00036"
+  },
+  {
+    "id": "PU00037",
+    "type": "user",
+    "summary": "User 37",
+    "name": "User 37",
+    "email": "user37@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0371X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user37@example.com",
+        "self": "https://api.pagerduty.com/users/PU00037/contact_methods/PC0371X",
+        "html_url": null
+      },
+      {
+        "id": "PC0372X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550137",
+        "self": "https://api.pagerduty.com/users/PU00037/contact_methods/PC0372X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0373X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550137",
+        "self": "https://api.pagerduty.com/users/PU00037/contact_methods/PC0373X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00037",
+    "html_url": "https://example.pagerduty.com/users/PU00037"
+  },
+  {
+    "id": "PU00038",
+    "type": "user",
+    "summary": "User 38",
+    "name": "User 38",
+    "email": "user38@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0381X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user38@example.com",
+        "self": "https://api.pagerduty.com/users/PU00038/contact_methods/PC0381X",
+        "html_url": null
+      },
+      {
+        "id": "PC0382X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550138",
+        "self": "https://api.pagerduty.com/users/PU00038/contact_methods/PC0382X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0383X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550138",
+        "self": "https://api.pagerduty.com/users/PU00038/contact_methods/PC0383X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00038",
+    "html_url": "https://example.pagerduty.com/users/PU00038"
+  },
+  {
+    "id": "PU00039",
+    "type": "user",
+    "summary": "User 39",
+    "name": "User 39",
+    "email": "user39@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0391X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user39@example.com",
+        "self": "https://api.pagerduty.com/users/PU00039/contact_methods/PC0391X",
+        "html_url": null
+      },
+      {
+        "id": "PC0392X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550139",
+        "self": "https://api.pagerduty.com/users/PU00039/contact_methods/PC0392X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0393X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550139",
+        "self": "https://api.pagerduty.com/users/PU00039/contact_methods/PC0393X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00039",
+    "html_url": "https://example.pagerduty.com/users/PU00039"
+  },
+  {
+    "id": "PU00040",
+    "type": "user",
+    "summary": "User 40",
+    "name": "User 40",
+    "email": "user40@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0401X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user40@example.com",
+        "self": "https://api.pagerduty.com/users/PU00040/contact_methods/PC0401X",
+        "html_url": null
+      },
+      {
+        "id": "PC0402X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550140",
+        "self": "https://api.pagerduty.com/users/PU00040/contact_methods/PC0402X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0403X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550140",
+        "self": "https://api.pagerduty.com/users/PU00040/contact_methods/PC0403X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00040",
+    "html_url": "https://example.pagerduty.com/users/PU00040"
+  },
+  {
+    "id": "PU00041",
+    "type": "user",
+    "summary": "User 41",
+    "name": "User 41",
+    "email": "user41@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0411X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user41@example.com",
+        "self": "https://api.pagerduty.com/users/PU00041/contact_methods/PC0411X",
+        "html_url": null
+      },
+      {
+        "id": "PC0412X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550141",
+        "self": "https://api.pagerduty.com/users/PU00041/contact_methods/PC0412X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0413X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550141",
+        "self": "https://api.pagerduty.com/users/PU00041/contact_methods/PC0413X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00041",
+    "html_url": "https://example.pagerduty.com/users/PU00041"
+  },
+  {
+    "id": "PU00042",
+    "type": "user",
+    "summary": "User 42",
+    "name": "User 42",
+    "email": "user42@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0421X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user42@example.com",
+        "self": "https://api.pagerduty.com/users/PU00042/contact_methods/PC0421X",
+        "html_url": null
+      },
+      {
+        "id": "PC0422X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550142",
+        "self": "https://api.pagerduty.com/users/PU00042/contact_methods/PC0422X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0423X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550142",
+        "self": "https://api.pagerduty.com/users/PU00042/contact_methods/PC0423X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00042",
+    "html_url": "https://example.pagerduty.com/users/PU00042"
+  },
+  {
+    "id": "PU00043",
+    "type": "user",
+    "summary": "User 43",
+    "name": "User 43",
+    "email": "user43@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0431X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user43@example.com",
+        "self": "https://api.pagerduty.com/users/PU00043/contact_methods/PC0431X",
+        "html_url": null
+      },
+      {
+        "id": "PC0432X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550143",
+        "self": "https://api.pagerduty.com/users/PU00043/contact_methods/PC0432X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0433X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550143",
+        "self": "https://api.pagerduty.com/users/PU00043/contact_methods/PC0433X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00043",
+    "html_url": "https://example.pagerduty.com/users/PU00043"
+  },
+  {
+    "id": "PU00044",
+    "type": "user",
+    "summary": "User 44",
+    "name": "User 44",
+    "email": "user44@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0441X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user44@example.com",
+        "self": "https://api.pagerduty.com/users/PU00044/contact_methods/PC0441X",
+        "html_url": null
+      },
+      {
+        "id": "PC0442X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550144",
+        "self": "https://api.pagerduty.com/users/PU00044/contact_methods/PC0442X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0443X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550144",
+        "self": "https://api.pagerduty.com/users/PU00044/contact_methods/PC0443X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00044",
+    "html_url": "https://example.pagerduty.com/users/PU00044"
+  },
+  {
+    "id": "PU00045",
+    "type": "user",
+    "summary": "User 45",
+    "name": "User 45",
+    "email": "user45@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0451X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user45@example.com",
+        "self": "https://api.pagerduty.com/users/PU00045/contact_methods/PC0451X",
+        "html_url": null
+      },
+      {
+        "id": "PC0452X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550145",
+        "self": "https://api.pagerduty.com/users/PU00045/contact_methods/PC0452X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0453X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550145",
+        "self": "https://api.pagerduty.com/users/PU00045/contact_methods/PC0453X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00045",
+    "html_url": "https://example.pagerduty.com/users/PU00045"
+  },
+  {
+    "id": "PU00046",
+    "type": "user",
+    "summary": "User 46",
+    "name": "User 46",
+    "email": "user46@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0461X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user46@example.com",
+        "self": "https://api.pagerduty.com/users/PU00046/contact_methods/PC0461X",
+        "html_url": null
+      },
+      {
+        "id": "PC0462X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550146",
+        "self": "https://api.pagerduty.com/users/PU00046/contact_methods/PC0462X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0463X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550146",
+        "self": "https://api.pagerduty.com/users/PU00046/contact_methods/PC0463X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00046",
+    "html_url": "https://example.pagerduty.com/users/PU00046"
+  },
+  {
+    "id": "PU00047",
+    "type": "user",
+    "summary": "User 47",
+    "name": "User 47",
+    "email": "user47@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0471X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user47@example.com",
+        "self": "https://api.pagerduty.com/users/PU00047/contact_methods/PC0471X",
+        "html_url": null
+      },
+      {
+        "id": "PC0472X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550147",
+        "self": "https://api.pagerduty.com/users/PU00047/contact_methods/PC0472X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0473X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550147",
+        "self": "https://api.pagerduty.com/users/PU00047/contact_methods/PC0473X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00047",
+    "html_url": "https://example.pagerduty.com/users/PU00047"
+  },
+  {
+    "id": "PU00048",
+    "type": "user",
+    "summary": "User 48",
+    "name": "User 48",
+    "email": "user48@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0481X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user48@example.com",
+        "self": "https://api.pagerduty.com/users/PU00048/contact_methods/PC0481X",
+        "html_url": null
+      },
+      {
+        "id": "PC0482X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550148",
+        "self": "https://api.pagerduty.com/users/PU00048/contact_methods/PC0482X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0483X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550148",
+        "self": "https://api.pagerduty.com/users/PU00048/contact_methods/PC0483X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [
+      {
+        "id": "PTEAM02",
+        "type": "team",
+        "summary": "DevOps",
+        "name": "DevOps",
+        "self": "https://api.pagerduty.com/teams/PTEAM02",
+        "html_url": "https://example.pagerduty.com/teams/PTEAM02"
+      }
+    ],
+    "self": "https://api.pagerduty.com/users/PU00048",
+    "html_url": "https://example.pagerduty.com/users/PU00048"
+  },
+  {
+    "id": "PU00049",
+    "type": "user",
+    "summary": "User 49",
+    "name": "User 49",
+    "email": "user49@example.com",
+    "time_zone": "America/Los_Angeles",
+    "color": "purple",
+    "role": "user",
+    "job_title": null,
+    "description": null,
+    "invitation_sent": false,
+    "contact_methods": [
+      {
+        "id": "PC0491X",
+        "type": "email_contact_method",
+        "summary": "Work",
+        "label": "Work",
+        "address": "user49@example.com",
+        "self": "https://api.pagerduty.com/users/PU00049/contact_methods/PC0491X",
+        "html_url": null
+      },
+      {
+        "id": "PC0492X",
+        "type": "phone_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550149",
+        "self": "https://api.pagerduty.com/users/PU00049/contact_methods/PC0492X",
+        "html_url": null,
+        "country_code": 1
+      },
+      {
+        "id": "PC0493X",
+        "type": "sms_contact_method",
+        "summary": "Mobile",
+        "label": "Mobile",
+        "address": "2025550149",
+        "self": "https://api.pagerduty.com/users/PU00049/contact_methods/PC0493X",
+        "html_url": null,
+        "country_code": 1
+      }
+    ],
+    "teams": [],
+    "self": "https://api.pagerduty.com/users/PU00049",
+    "html_url": "https://example.pagerduty.com/users/PU00049"
+  }
+]

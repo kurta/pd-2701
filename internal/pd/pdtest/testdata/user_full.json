@@ -1,0 +1,96 @@
+{
+  "id": "PFULL01",
+  "type": "user",
+  "summary": "Fixture Full",
+  "name": "Fixture Full",
+  "email": "fixture@example.com",
+  "time_zone": "Europe/Dublin",
+  "color": "green",
+  "role": "admin",
+  "job_title": "Engineer",
+  "description": "Hand-written fixture",
+  "invitation_sent": false,
+  "billed": true,
+  "locale": "en-US",
+  "coordinated_incidents": [],
+  "avatar_url": "https://example.com/avatars/PFULL01.png",
+  "billing_ref": 123456789012345678,
+  "contact_methods": [
+    {
+      "id": "PC0901X",
+      "type": "email_contact_method",
+      "summary": "Personal",
+      "label": "Personal",
+      "address": "fixture.home@example.com",
+      "self": "https://api.pagerduty.com/users/PU00090/contact_methods/PC0901X",
+      "html_url": null,
+      "send_html_email": false
+    },
+    {
+      "id": "PC0902X",
+      "type": "phone_contact_method",
+      "summary": "Mobile",
+      "label": "Mobile",
+      "address": "2025550190",
+      "self": "https://api.pagerduty.com/users/PU00090/contact_methods/PC0902X",
+      "html_url": null,
+      "country_code": 1
+    },
+    {
+      "id": "PC0903X",
+      "type": "phone_contact_method",
+      "summary": "Desk",
+      "label": "Desk",
+      "address": "2025550191",
+      "self": "https://api.pagerduty.com/users/PU00090/contact_methods/PC0903X",
+      "html_url": null,
+      "country_code": 44
+    },
+    {
+      "id": "PC0904X",
+      "type": "sms_contact_method",
+      "summary": "Mobile",
+      "label": "Mobile",
+      "address": "2025550190",
+      "self": "https://api.pagerduty.com/users/PU00090/contact_methods/PC0904X",
+      "html_url": null,
+      "country_code": 1
+    },
+    {
+      "id": "PC0905X",
+      "type": "push_notification_contact_method",
+      "summary": "Phone app",
+      "label": "Phone app",
+      "address": "device-token-90",
+      "self": "https://api.pagerduty.com/users/PU00090/contact_methods/PC0905X",
+      "html_url": null
+    }
+  ],
+  "notification_rules": [
+    {
+      "id": "PN0901X",
+      "type": "assignment_notification_rule",
+      "summary": "0 minutes: channel PC",
+      "start_delay_in_minutes": 0,
+      "urgency": "high",
+      "contact_method": {
+        "id": "PC0902X",
+        "type": "phone_contact_method_reference"
+      },
+      "self": "https://api.pagerduty.com/users/PFULL01/notification_rules/PN0901X"
+    }
+  ],
+  "teams": [
+    {
+      "id": "PTEAM01",
+      "type": "team",
+      "summary": "Ops",
+      "name": "Ops",
+      "description": null,
+      "self": "https://api.pagerduty.com/teams/PTEAM01",
+      "html_url": "https://example.pagerduty.com/teams/PTEAM01"
+    }
+  ],
+  "self": "https://api.pagerduty.com/users/PFULL01",
+  "html_url": "https://example.pagerduty.com/users/PFULL01"
+}

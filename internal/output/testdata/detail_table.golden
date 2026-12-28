@@ -1,0 +1,145 @@
+PFULL01  id                                            PFULL01
+PFULL01  name                                          Fixture Full
+PFULL01  login_email                                   fixture@example.com
+PFULL01  contact_email[0].address                      fixture.home@example.com
+PFULL01  contact_email[0].html_url
+PFULL01  contact_email[0].id                           PC0901X
+PFULL01  contact_email[0].label                        Personal
+PFULL01  contact_email[0].self                         https://api.pagerduty.com/users/PU00090/contact_methods/PC0901X
+PFULL01  contact_email[0].send_html_email              false
+PFULL01  contact_email[0].summary                      Personal
+PFULL01  contact_email[0].type                         email_contact_method
+PFULL01  phone[0].address                              2025550190
+PFULL01  phone[0].country_code                         1
+PFULL01  phone[0].html_url
+PFULL01  phone[0].id                                   PC0902X
+PFULL01  phone[0].label                                Mobile
+PFULL01  phone[0].self                                 https://api.pagerduty.com/users/PU00090/contact_methods/PC0902X
+PFULL01  phone[0].summary                              Mobile
+PFULL01  phone[0].type                                 phone_contact_method
+PFULL01  phone[1].address                              2025550191
+PFULL01  phone[1].country_code                         44
+PFULL01  phone[1].html_url
+PFULL01  phone[1].id                                   PC0903X
+PFULL01  phone[1].label                                Desk
+PFULL01  phone[1].self                                 https://api.pagerduty.com/users/PU00090/contact_methods/PC0903X
+PFULL01  phone[1].summary                              Desk
+PFULL01  phone[1].type                                 phone_contact_method
+PFULL01  sms[0].address                                2025550190
+PFULL01  sms[0].country_code                           1
+PFULL01  sms[0].html_url
+PFULL01  sms[0].id                                     PC0904X
+PFULL01  sms[0].label                                  Mobile
+PFULL01  sms[0].self                                   https://api.pagerduty.com/users/PU00090/contact_methods/PC0904X
+PFULL01  sms[0].summary                                Mobile
+PFULL01  sms[0].type                                   sms_contact_method
+PFULL01  push[0].address                               device-token-90
+PFULL01  push[0].html_url
+PFULL01  push[0].id                                    PC0905X
+PFULL01  push[0].label                                 Phone app
+PFULL01  push[0].self                                  https://api.pagerduty.com/users/PU00090/contact_methods/PC0905X
+PFULL01  push[0].summary                               Phone app
+PFULL01  push[0].type                                  push_notification_contact_method
+PFULL01  avatar_url                                    https://example.com/avatars/PFULL01.png
+PFULL01  billed                                        true
+PFULL01  billing_ref                                   123456789012345678
+PFULL01  color                                         green
+PFULL01  coordinated_incidents                         []
+PFULL01  description                                   Hand-written fixture
+PFULL01  html_url                                      https://example.pagerduty.com/users/PFULL01
+PFULL01  invitation_sent                               false
+PFULL01  job_title                                     Engineer
+PFULL01  locale                                        en-US
+PFULL01  notification_rules[0].contact_method.id       PC0902X
+PFULL01  notification_rules[0].contact_method.type     phone_contact_method_reference
+PFULL01  notification_rules[0].id                      PN0901X
+PFULL01  notification_rules[0].self                    https://api.pagerduty.com/users/PFULL01/notification_rules/PN0901X
+PFULL01  notification_rules[0].start_delay_in_minutes  0
+PFULL01  notification_rules[0].summary                 0 minutes: channel PC
+PFULL01  notification_rules[0].type                    assignment_notification_rule
+PFULL01  notification_rules[0].urgency                 high
+PFULL01  role                                          admin
+PFULL01  self                                          https://api.pagerduty.com/users/PFULL01
+PFULL01  summary                                       Fixture Full
+PFULL01  teams[0].description
+PFULL01  teams[0].html_url                             https://example.pagerduty.com/teams/PTEAM01
+PFULL01  teams[0].id                                   PTEAM01
+PFULL01  teams[0].name                                 Ops
+PFULL01  teams[0].self                                 https://api.pagerduty.com/teams/PTEAM01
+PFULL01  teams[0].summary                              Ops
+PFULL01  teams[0].type                                 team
+PFULL01  time_zone                                     Europe/Dublin
+PFULL01  type                                          user
+
+POWNER1  id                                            POWNER1
+POWNER1  name                                          Fixture Owner
+POWNER1  login_email                                   fixture@example.com
+POWNER1  contact_email[0].address                      fixture.home@example.com
+POWNER1  contact_email[0].html_url
+POWNER1  contact_email[0].id                           PC0911X
+POWNER1  contact_email[0].label                        Personal
+POWNER1  contact_email[0].self                         https://api.pagerduty.com/users/PU00091/contact_methods/PC0911X
+POWNER1  contact_email[0].send_html_email              false
+POWNER1  contact_email[0].summary                      Personal
+POWNER1  contact_email[0].type                         email_contact_method
+POWNER1  phone[0].address                              2025550190
+POWNER1  phone[0].country_code                         1
+POWNER1  phone[0].html_url
+POWNER1  phone[0].id                                   PC0912X
+POWNER1  phone[0].label                                Mobile
+POWNER1  phone[0].self                                 https://api.pagerduty.com/users/PU00091/contact_methods/PC0912X
+POWNER1  phone[0].summary                              Mobile
+POWNER1  phone[0].type                                 phone_contact_method
+POWNER1  phone[1].address                              2025550191
+POWNER1  phone[1].country_code                         44
+POWNER1  phone[1].html_url
+POWNER1  phone[1].id                                   PC0913X
+POWNER1  phone[1].label                                Desk
+POWNER1  phone[1].self                                 https://api.pagerduty.com/users/PU00091/contact_methods/PC0913X
+POWNER1  phone[1].summary                              Desk
+POWNER1  phone[1].type                                 phone_contact_method
+POWNER1  sms[0].address                                2025550190
+POWNER1  sms[0].country_code                           1
+POWNER1  sms[0].html_url
+POWNER1  sms[0].id                                     PC0914X
+POWNER1  sms[0].label                                  Mobile
+POWNER1  sms[0].self                                   https://api.pagerduty.com/users/PU00091/contact_methods/PC0914X
+POWNER1  sms[0].summary                                Mobile
+POWNER1  sms[0].type                                   sms_contact_method
+POWNER1  push[0].address                               device-token-91
+POWNER1  push[0].html_url
+POWNER1  push[0].id                                    PC0915X
+POWNER1  push[0].label                                 Phone app
+POWNER1  push[0].self                                  https://api.pagerduty.com/users/PU00091/contact_methods/PC0915X
+POWNER1  push[0].summary                               Phone app
+POWNER1  push[0].type                                  push_notification_contact_method
+POWNER1  avatar_url                                    https://example.com/avatars/POWNER1.png
+POWNER1  billed                                        true
+POWNER1  billing_ref                                   123456789012345678
+POWNER1  color                                         green
+POWNER1  coordinated_incidents                         []
+POWNER1  description                                   Hand-written fixture
+POWNER1  html_url                                      https://example.pagerduty.com/users/POWNER1
+POWNER1  invitation_sent                               false
+POWNER1  job_title                                     Engineer
+POWNER1  locale                                        en-US
+POWNER1  notification_rules[0].contact_method.id       PC0912X
+POWNER1  notification_rules[0].contact_method.type     phone_contact_method_reference
+POWNER1  notification_rules[0].id                      PN0911X
+POWNER1  notification_rules[0].self                    https://api.pagerduty.com/users/POWNER1/notification_rules/PN0911X
+POWNER1  notification_rules[0].start_delay_in_minutes  0
+POWNER1  notification_rules[0].summary                 0 minutes: channel PC
+POWNER1  notification_rules[0].type                    assignment_notification_rule
+POWNER1  notification_rules[0].urgency                 high
+POWNER1  role                                          admin
+POWNER1  self                                          https://api.pagerduty.com/users/POWNER1
+POWNER1  summary                                       Fixture Owner
+POWNER1  teams[0].description
+POWNER1  teams[0].html_url                             https://example.pagerduty.com/teams/PTEAM01
+POWNER1  teams[0].id                                   PTEAM01
+POWNER1  teams[0].name                                 Ops
+POWNER1  teams[0].self                                 https://api.pagerduty.com/teams/PTEAM01
+POWNER1  teams[0].summary                              Ops
+POWNER1  teams[0].type                                 team
+POWNER1  time_zone                                     Europe/Dublin
+POWNER1  type                                          user
